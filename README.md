@@ -4,7 +4,7 @@ Always trying to learn more and more ;)
 <br>
 Systems Development Technician
 
-### 🧠 Tech Stack (Learning & Using)
+### 🧠 Tech Stack
 
 #### Front-end
 <div>
@@ -21,8 +21,6 @@ Systems Development Technician
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="35"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="35"/>
 </div>
-
-### 📊 GitHub Activity
 
 ![Snake animation](https://github.com/valeriotheus/valeriotheus/blob/output/github-contribution-grid-snake.svg)
 
