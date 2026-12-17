@@ -2,7 +2,7 @@
 
 Always trying to learn more and more ;)
 <br>
-ETEC Student in System Development Technician Program (3/3)
+Systems Development Technician
 
 ### 🧠 Tech Stack (Learning & Using)
 
